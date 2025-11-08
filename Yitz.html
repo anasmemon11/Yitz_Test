@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Joseph Hollander — Rebrand (Landing)</title>
+  <meta name="description" content="Clean modern law firm landing page mockup for Joseph Hollander." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #f7fbff;
+      --card: #ffffff;
+      --text: #0b2540;
+      --muted: #536a84;
+      --accent-blue: #0b6ff2; /* primary blue */
+      --accent-gold: #d4a537; /* gold */
+      --glass: rgba(11,37,64,0.06);
+      --radius: 14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0}
+    body{
+      background:linear-gradient(180deg, #f6fbff 0%, #f3f8ff 60%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;align-items:flex-start;justify-content:center;padding:40px 20px;
+    }
+
+    /* Container */
+    .frame{
+      max-width:1100px;width:100%;
+    }
+
+    /* Top bar */
+    header{
+      display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-radius:12px;background:transparent;
+      margin-bottom:18px;
+    }
+
+    .brand{
+      display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--text);
+    }
+
+    .logo{
+      width:56px;height:56px;display:inline-grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,var(--accent-blue), #0a58c9);
+      box-shadow:0 6px 20px rgba(11,47,95,0.12);
+      flex-shrink:0;
+    }
+
+    .logo svg{display:block;width:36px;height:36px}
+
+    .brand h1{margin:0;font-size:16px;font-weight:700;letter-spacing:0.1px}
+    .brand p{margin:0;font-size:13px;color:var(--muted)}
+
+    nav{display:flex;align-items:center;gap:14px}
+    nav a{font-size:14px;color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px}
+    nav a.cta{background:var(--accent-gold);color:#082033;font-weight:600}
+
+    /* Hero */
+    .hero{
+      display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.5));border-radius:var(--radius);padding:48px;box-shadow:0 10px 30px rgba(11,37,64,0.06);
+    }
+
+    .eyebrow{display:inline-block;background:var(--glass);padding:8px 12px;border-radius:999px;font-size:13px;color:var(--accent-blue);font-weight:600;margin-bottom:18px}
+
+    .headline{font-size:34px;line-height:1.02;margin:0 0 16px 0;font-weight:800;color:var(--text)}
+    .headline small{display:block;font-size:18px;font-weight:600;color:var(--muted);margin-top:8px}
+
+    .lead{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:22px}
+
+    .actions{display:flex;gap:12px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:12px;font-weight:700;border:0;cursor:pointer}
+    .btn-primary{background:var(--accent-blue);color:white;box-shadow:0 8px 26px rgba(11,111,242,0.18)}
+    .btn-ghost{background:transparent;border:2px solid rgba(11,37,64,0.06);color:var(--text)}
+
+    .trust{display:flex;gap:14px;align-items:center;margin-top:18px}
+    .trust img{height:22px;opacity:0.85}
+
+    /* Card on right */
+    .card{
+      background:linear-gradient(180deg,#ffffff,#fbfdff);padding:20px;border-radius:12px;box-shadow:0 8px 30px rgba(11,37,64,0.06);
+    }
+
+    .card h3{margin:0 0 8px 0;font-size:18px}
+    .card p{margin:0 0 18px 0;color:var(--muted)}
+
+    .contact-row{display:flex;gap:10px;align-items:center}
+    .contact-avatar{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--accent-gold), #c78f2e);display:grid;place-items:center;font-weight:700;color:#082033}
+
+    .contact-info{flex:1}
+    .contact-info strong{display:block}
+    .contact-info small{color:var(--muted)}
+
+    /* Footer small */
+    .meta{margin-top:12px;font-size:13px;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr;}
+      .logo{width:48px;height:48px}
+      .brand h1{font-size:15px}
+      .headline{font-size:28px}
+    }
+
+    @media (max-width:520px){
+      body{padding:20px}
+      .frame{max-width:460px}
+      .hero{padding:28px}
+      .headline{font-size:22px}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="frame">
+
+    <header>
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden="true">
+          <!-- Mark: minimalist monogram icon (JH) inside shield-like rounded square -->
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="rgba(255,255,255,0.18)" />
+            <g transform="translate(6,6)">
+              <path d="M10 44V6h6v34h10V6h6v38" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+            </g>
+          </svg>
+        </div>
+        <div>
+          <h1>Joseph Hollander</h1>
+          <p>Estate & Business Law</p>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#practice">Practice Areas</a>
+        <a href="#about">About</a>
+        <a class="cta" href="mailto:hello@josephhollander.com">Get in touch</a>
+      </nav>
+    </header>
+
+    <section class="hero" role="region" aria-label="Hero — Joseph Hollander">
+
+      <div>
+        <span class="eyebrow">Trusted Counsel • Since 1998</span>
+        <h2 class="headline">Clear legal guidance for families & small businesses
+          <small>Practical, decisive representation — tailored to your goals.</small>
+        </h2>
+
+        <p class="lead">We bring decades of courtroom and transactional experience to help you plan, protect, and succeed. From estate planning to complex business matters, our approach is practical, compassionate, and results-focused.</p>
+
+        <div class="actions">
+          <button class="btn btn-primary" onclick="location.href='mailto:hello@josephhollander.com'">Schedule a Consultation</button>
+          <button class="btn btn-ghost" onclick="document.getElementById('practice').scrollIntoView({behavior:'smooth'})">View Practice Areas</button>
+        </div>
+
+        <div class="trust" aria-hidden="true">
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='28'><rect rx='4' width='120' height='28' fill='%230b6ff2'/><text x='60' y='18' font-family='Arial' font-size='12' fill='white' text-anchor='middle'>Accredited • Member</text></svg>" alt="membership"/>
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='28'><rect rx='4' width='120' height='28' fill='%23d4a537'/><text x='60' y='18' font-family='Arial' font-size='12' fill='%23082033' text-anchor='middle'>Client Satisfaction</text></svg>" alt="satisfaction"/>
+        </div>
+
+      </div>
+
+      <aside class="card" aria-label="Contact card">
+        <h3>Speak with Joseph</h3>
+        <p>Confidential 30-minute consultation. No obligation — clear next steps.</p>
+
+        <div class="contact-row">
+          <div class="contact-avatar">JH</div>
+          <div class="contact-info">
+            <strong>Joseph Hollander, Esq.</strong>
+            <small>Founder • Estate & Business Law</small>
+          </div>
+        </div>
+
+        <div style="height:18px"></div>
+
+        <a class="btn btn-primary" href="mailto:hello@josephhollander.com">Email Joseph</a>
+
+        <p class="meta">Office: (555) 555-5555 • 123 Main Street, City</p>
+      </aside>
+
+    </section>
+
+    <!-- Minimal second block (below the fold preview) -->
+    <section id="practice" style="margin-top:18px;padding:20px;border-radius:12px;background:transparent;">
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+        <div style="min-width:0;flex:1">
+          <h3 style="margin:0 0 6px 0">Practice Areas</h3>
+          <p style="margin:0;color:var(--muted)">Estate Planning · Trust Administration · Business Formation · Contract & Litigation Support</p>
+        </div>
+        <div>
+          <button class="btn btn-ghost" onclick="alert('Download a one-page firm brochure — placeholder')">Download Brochure</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    // Small JS: accessible focus outline for keyboard users
+    (function(){
+      function handleFirstTab(e){
+        if(e.key === 'Tab'){
+          document.body.classList.add('show-focus');
+          window.removeEventListener('keydown', handleFirstTab);
+        }
+      }
+      window.addEventListener('keydown', handleFirstTab);
+    })();
+  </script>
+</body>
+</html>
